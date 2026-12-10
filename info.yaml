@@ -16,8 +16,8 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "IO"
-  ui[1]: "I1"
+  ui[0]: "A"
+  ui[1]: "B"
   ui[2]: "S"
   ui[3]: ""
   ui[4]: ""
